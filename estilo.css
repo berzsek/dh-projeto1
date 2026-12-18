@@ -1,0 +1,309 @@
+/* =====================================================
+   Rodflix - estilo.css. Mobile-first (base a 320 px).
+   ===================================================== */
+
+/* ===== 1. Variáveis ===== */
+:root {
+  --cor-fundo: #141414;
+  --cor-superficie: #222222;
+  --cor-texto: #f5f5f5;
+  --cor-texto-suave: #b3b3b3;
+  --cor-destaque: #ff6b6b;
+  --cor-estrela: #ffd700;
+  --cor-estrela-vazia: #6b6b6b;
+  --cor-borda: #8a8a8a;
+  --cor-linha: #333333;
+  --espaco: 1rem;
+  --raio: 0.5rem;
+  --largura-max: 80rem;
+  --duracao: 200ms;
+  --cor-preto: #000000;
+  --sombra-forte: rgb(0 0 0 / 0.85);
+  --sombra-suave: rgb(0 0 0 / 0.5);
+}
+
+/* ===== 2. Base ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: var(--espaco);
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+:is(header, main, footer) {
+  max-width: var(--largura-max);
+  margin-inline: auto;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+a { color: var(--cor-destaque); }
+
+:is(h1, h2, h3) { line-height: 1.2; }
+
+/* ===== 3. Acessibilidade ===== */
+:focus-visible {
+  outline: 3px solid var(--cor-estrela);
+  outline-offset: 2px;
+}
+
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.salto {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  padding: 0.5rem 1rem;
+  background: var(--cor-estrela);
+  color: var(--cor-preto);
+  transform: translateY(-100%);
+
+  &:focus { transform: translateY(0); }
+}
+
+/* ===== 4. Cabeçalho, botões e rodapé ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espaco);
+  margin-bottom: var(--espaco);
+  padding-bottom: var(--espaco);
+  border-bottom: 1px solid var(--cor-linha);
+
+  h1 {
+    margin: 0;
+    font-size: 1.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  h1 a { color: var(--cor-destaque); text-decoration: none; }
+}
+
+footer {
+  margin-top: calc(var(--espaco) * 3);
+  padding-top: var(--espaco);
+  border-top: 1px solid var(--cor-linha);
+  color: var(--cor-texto-suave);
+  font-size: 0.875rem;
+}
+
+button,
+.botao {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  border: 2px solid var(--cor-destaque);
+  border-radius: var(--raio);
+  background: transparent;
+  color: var(--cor-texto);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao {
+  background: var(--cor-destaque);
+  color: var(--cor-fundo);
+}
+
+header button[popovertarget] { anchor-name: --botao-menu; }
+
+/* ===== 5. Menu ocultável (popover) ===== */
+#menu {
+  inset: 4.5rem 1rem auto auto;
+  margin: 0;
+  padding: var(--espaco);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+
+  ul { margin: var(--espaco) 0 0; padding: 0; list-style: none; }
+  a { display: block; padding: 0.5rem; }
+}
+
+/* Preso ao botão Menu (se o browser suportar) */
+@supports (position-area: bottom) {
+  #menu {
+    inset: auto;
+    position-anchor: --botao-menu;
+    position-area: bottom span-left;
+    margin-top: 0.5rem;
+  }
+}
+
+/* ===== 6. SPA: uma secção visível de cada vez ===== */
+main > section { display: none; }
+main:has(:target:not(#inicio)) #inicio { display: none; }
+main > section:target { display: block; }
+
+/* títulos das secções */
+main > section:not(#inicio) h2 {
+  margin: 0 0 var(--espaco);
+  font-size: 1.75rem;
+}
+
+/* ===== 7. Landing (imagem de destaque com texto por cima) ===== */
+#inicio {
+  display: grid;
+  border-radius: var(--raio);
+  overflow: hidden;
+
+  img {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100%;
+    min-height: 20rem;
+    object-fit: cover;
+  }
+
+  .destaque {
+    grid-area: 1 / 1;
+    align-self: end;
+    padding: calc(var(--espaco) * 1.5);
+    background: linear-gradient(to top, var(--sombra-forte), transparent);
+
+    h2 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+    p { margin: 0 0 var(--espaco); max-width: 36rem; }
+  }
+}
+
+/* ===== 8. Mosaico ===== */
+/* uma categoria (menu) ou todas juntas (Catálogo) */
+main > section:target:has(article),
+main:has(#catalogo:target) > section:has(article) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: var(--espaco);
+  margin-bottom: calc(var(--espaco) * 2);
+
+  h2 { grid-column: 1 / -1; margin: 0; }
+}
+
+article {
+  container-type: inline-size;
+  container-name: cartao;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-linha);
+  border-radius: var(--raio);
+  padding: 0.5rem;
+
+  img { border-radius: var(--raio); }
+  :is(h3, p) { margin: 0.25rem 0; }
+  h3 { font-size: 1rem; }
+  p { color: var(--cor-texto-suave); font-size: 0.875rem; }
+  a { font-size: 0.875rem; }
+}
+
+@container cartao (min-width: 12rem) {
+  h3 { font-size: 1.25rem; }
+}
+
+/* ===== 9. Detalhe e estrelas (só CSS) ===== */
+main > section[id^="detalhe"]:target {
+  display: grid;
+  gap: var(--espaco);
+  justify-items: start;
+
+  img { max-width: 16rem; }
+  .info { max-width: 40rem; }
+  .info p { margin: 0 0 var(--espaco); }
+}
+
+.estrelas::before {
+  content: "★★★★★";
+  background: linear-gradient(
+    90deg,
+    var(--cor-estrela) calc(var(--nota) / 5 * 100%),
+    var(--cor-estrela-vazia) 0
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ===== 10. Configurações ===== */
+form { max-width: 32rem; }
+
+fieldset {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.25rem 0;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  flex: none;
+  position: relative;
+  width: 2.75rem;
+  height: 1.5rem;
+  margin: 0;
+  border: 2px solid var(--cor-borda);
+  border-radius: 1rem;
+  background: var(--cor-superficie);
+  cursor: pointer;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0.15rem auto 0.15rem 0.15rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--cor-texto);
+  }
+
+  &:checked {
+    border-color: var(--cor-destaque);
+    background: var(--cor-destaque);
+  }
+
+  &:checked::before { inset-inline-start: calc(100% - 1.15rem); }
+}
+
+/* ===== 11. Movimento (respeita preferências) ===== */
+@media (prefers-reduced-motion: no-preference) {
+  article {
+    transition: transform var(--duracao) ease-out,
+                box-shadow var(--duracao) ease-out;
+  }
+  article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem var(--sombra-suave);
+  }
+}
+
+/* ===== 12. Ecrãs maiores ===== */
+@media (min-width: 40rem) {
+  body { padding: calc(var(--espaco) * 2); }
+
+  main > section:target:has(article),
+  main:has(#catalogo:target) > section:has(article) {
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  }
+
+  #inicio img { min-height: 24rem; }
+  #inicio .destaque h2 { font-size: 2.75rem; }
+
+  main > section[id^="detalhe"]:target {
+    grid-template-columns: minmax(0, 18rem) 1fr;
+    gap: calc(var(--espaco) * 2);
+    align-items: start;
+  }
+}

@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rodflix: protótipo de uma plataforma de streaming em HTML e CSS." />
+    <title>Rodflix</title>
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <a class="salto" href="#principal">Saltar para o conteúdo</a>
+
+    <header>
+      <h1><a href="#inicio">Rodflix</a></h1>
+      <button type="button" popovertarget="menu">Menu</button>
+    </header>
+
+    <nav id="menu" popover aria-label="Categorias">
+      <button type="button" popovertarget="menu" popovertargetaction="hide">Fechar menu</button>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#series">Séries</a></li>
+        <li><a href="#filmes">Filmes</a></li>
+        <li><a href="#curtas">Curtas</a></li>
+        <li><a href="#originais">Originais</a></li>
+        <li><a href="#documentarios">Documentários</a></li>
+        <li><a href="#configuracoes">Configurações</a></li>
+      </ul>
+    </nav>
+
+    <main id="principal">
+      <section id="inicio" aria-labelledby="titulo-inicio">
+        <img src="img/destaque.jpg" alt="Horizonte de uma cidade ao pôr do sol, com o sol grande por detrás dos prédios" width="1280" height="720" />
+        <div class="destaque">
+          <h2 id="titulo-inicio">Bem-vindo ao Rodflix</h2>
+          <p>Séries, filmes, curtas, originais e documentários num só sítio.</p>
+          <a class="botao" href="#catalogo">Ver catálogo</a>
+        </div>
+      </section>
+
+      <section id="catalogo" aria-labelledby="titulo-catalogo">
+        <h2 id="titulo-catalogo">Catálogo</h2>
+        <p>Todas as categorias numa só página.</p>
+      </section>
+
+      <section id="series" aria-labelledby="titulo-series">
+        <h2 id="titulo-series">Séries</h2>
+        <article>
+          <img src="img/capa1.jpg" alt="Capa de Eclipse: um eclipse solar com uma coroa laranja sobre montanhas" width="400" height="600" loading="lazy" />
+          <h3>Eclipse</h3>
+          <p>2024</p>
+          <a href="#detalhe-1">Detalhes<span class="so-leitor"> de Eclipse</span></a>
+        </article>
+        <article>
+          <img src="img/capa2.jpg" alt="Capa de Maré Alta: um pequeno barco num mar agitado, de noite, com a lua ao fundo" width="400" height="600" loading="lazy" />
+          <h3>Maré Alta</h3>
+          <p>2023</p>
+          <a href="#detalhe-2">Detalhes<span class="so-leitor"> de Maré Alta</span></a>
+        </article>
+        <article>
+          <img src="img/capa3.jpg" alt="Capa de Última Fronteira: uma estrada reta ao pôr do sol, a caminho das montanhas" width="400" height="600" loading="lazy" />
+          <h3>Última Fronteira</h3>
+          <p>2025</p>
+          <a href="#detalhe-3">Detalhes<span class="so-leitor"> de Última Fronteira</span></a>
+        </article>
+        <article>
+          <img src="img/capa4.jpg" alt="Capa de Cinzas: brasas a subir no escuro, sobre uma colina" width="400" height="600" loading="lazy" />
+          <h3>Cinzas</h3>
+          <p>2025</p>
+          <a href="#detalhe-4">Detalhes<span class="so-leitor"> de Cinzas</span></a>
+        </article>
+        <article>
+          <img src="img/capa5.jpg" alt="Capa de Sinal: uma torre de rádio com ondas de sinal no céu" width="400" height="600" loading="lazy" />
+          <h3>Sinal</h3>
+          <p>2026</p>
+          <a href="#detalhe-5">Detalhes<span class="so-leitor"> de Sinal</span></a>
+        </article>
+        <article>
+          <img src="img/capa6.jpg" alt="Capa de Aurora: uma aurora boreal verde e roxa sobre montanhas" width="400" height="600" loading="lazy" />
+          <h3>Aurora</h3>
+          <p>2026</p>
+          <a href="#detalhe-6">Detalhes<span class="so-leitor"> de Aurora</span></a>
+        </article>
+      </section>
+
+      <section id="filmes" aria-labelledby="titulo-filmes">
+        <h2 id="titulo-filmes">Filmes</h2>
+        <article>
+          <img src="img/capa7.jpg" alt="Capa de O Farol: um farol ao luar, com o feixe de luz sobre o mar" width="400" height="600" loading="lazy" />
+          <h3>O Farol</h3>
+          <p>2022</p>
+          <a href="#detalhe-7">Detalhes<span class="so-leitor"> de O Farol</span></a>
+        </article>
+        <article>
+          <img src="img/capa8.jpg" alt="Capa de Cidade de Vidro: arranha-céus com janelas acesas refletidos na água" width="400" height="600" loading="lazy" />
+          <h3>Cidade de Vidro</h3>
+          <p>2024</p>
+          <a href="#detalhe-8">Detalhes<span class="so-leitor"> de Cidade de Vidro</span></a>
+        </article>
+        <article>
+          <img src="img/capa9.jpg" alt="Capa de Noite Branca: uma linha de comboio coberta de neve, de noite, com uma luz ao fundo" width="400" height="600" loading="lazy" />
+          <h3>Noite Branca</h3>
+          <p>2021</p>
+          <a href="#detalhe-9">Detalhes<span class="so-leitor"> de Noite Branca</span></a>
+        </article>
+        <article>
+          <img src="img/capa10.jpg" alt="Capa de Deserto: dunas ao pôr do sol com um sol enorme" width="400" height="600" loading="lazy" />
+          <h3>Deserto</h3>
+          <p>2023</p>
+          <a href="#detalhe-10">Detalhes<span class="so-leitor"> de Deserto</span></a>
+        </article>
+        <article>
+          <img src="img/capa11.jpg" alt="Capa de Último Verão: um campo de trigo ao entardecer" width="400" height="600" loading="lazy" />
+          <h3>Último Verão</h3>
+          <p>2021</p>
+          <a href="#detalhe-11">Detalhes<span class="so-leitor"> de Último Verão</span></a>
+        </article>
+        <article>
+          <img src="img/capa12.jpg" alt="Capa de A Ponte: uma ponte suspensa envolta em nevoeiro ao amanhecer" width="400" height="600" loading="lazy" />
+          <h3>A Ponte</h3>
+          <p>2024</p>
+          <a href="#detalhe-12">Detalhes<span class="so-leitor"> de A Ponte</span></a>
+        </article>
+      </section>
+
+      <section id="curtas" aria-labelledby="titulo-curtas">
+        <h2 id="titulo-curtas">Curtas</h2>
+        <article>
+          <img src="img/capa13.jpg" alt="Capa de Papel de Lua: um avião de papel a voar junto a uma lua crescente" width="400" height="600" loading="lazy" />
+          <h3>Papel de Lua</h3>
+          <p>2025</p>
+          <a href="#detalhe-13">Detalhes<span class="so-leitor"> de Papel de Lua</span></a>
+        </article>
+        <article>
+          <img src="img/capa14.jpg" alt="Capa de Silêncio: uma onda sonora que se vai apagando numa linha reta" width="400" height="600" loading="lazy" />
+          <h3>Silêncio</h3>
+          <p>2023</p>
+          <a href="#detalhe-14">Detalhes<span class="so-leitor"> de Silêncio</span></a>
+        </article>
+        <article>
+          <img src="img/capa15.jpg" alt="Capa de Chuva: luzes desfocadas de uma cidade e chuva numa janela" width="400" height="600" loading="lazy" />
+          <h3>Chuva</h3>
+          <p>2024</p>
+          <a href="#detalhe-15">Detalhes<span class="so-leitor"> de Chuva</span></a>
+        </article>
+        <article>
+          <img src="img/capa16.jpg" alt="Capa de Balão: um balão de ar quente no céu ao entardecer" width="400" height="600" loading="lazy" />
+          <h3>Balão</h3>
+          <p>2025</p>
+          <a href="#detalhe-16">Detalhes<span class="so-leitor"> de Balão</span></a>
+        </article>
+        <article>
+          <img src="img/capa17.jpg" alt="Capa de Sombras: uma figura com uma longa sombra ao fim do dia" width="400" height="600" loading="lazy" />
+          <h3>Sombras</h3>
+          <p>2023</p>
+          <a href="#detalhe-17">Detalhes<span class="so-leitor"> de Sombras</span></a>
+        </article>
+        <article>
+          <img src="img/capa18.jpg" alt="Capa de Janela: uma janela iluminada numa parede escura, com uma silhueta dentro" width="400" height="600" loading="lazy" />
+          <h3>Janela</h3>
+          <p>2025</p>
+          <a href="#detalhe-18">Detalhes<span class="so-leitor"> de Janela</span></a>
+        </article>
+      </section>
+
+      <section id="originais" aria-labelledby="titulo-originais">
+        <h2 id="titulo-originais">Originais</h2>
+        <article>
+          <img src="img/capa19.jpg" alt="Capa de Origem: pontos de luz em espiral a partir de um centro brilhante" width="400" height="600" loading="lazy" />
+          <h3>Origem</h3>
+          <p>2026</p>
+          <a href="#detalhe-19">Detalhes<span class="so-leitor"> de Origem</span></a>
+        </article>
+        <article>
+          <img src="img/capa20.jpg" alt="Capa de Horizonte Zero: o horizonte de uma cidade com o sol grande a pôr-se" width="400" height="600" loading="lazy" />
+          <h3>Horizonte Zero</h3>
+          <p>2026</p>
+          <a href="#detalhe-20">Detalhes<span class="so-leitor"> de Horizonte Zero</span></a>
+        </article>
+        <article>
+          <img src="img/capa21.jpg" alt="Capa de Código Vermelho: uma grelha vermelha em perspetiva com falhas de imagem" width="400" height="600" loading="lazy" />
+          <h3>Código Vermelho</h3>
+          <p>2026</p>
+          <a href="#detalhe-21">Detalhes<span class="so-leitor"> de Código Vermelho</span></a>
+        </article>
+        <article>
+          <img src="img/capa22.jpg" alt="Capa de Nova: um planeta com anel no espaço, rodeado de estrelas" width="400" height="600" loading="lazy" />
+          <h3>Nova</h3>
+          <p>2026</p>
+          <a href="#detalhe-22">Detalhes<span class="so-leitor"> de Nova</span></a>
+        </article>
+        <article>
+          <img src="img/capa23.jpg" alt="Capa de Labirinto: um labirinto de linhas luminosas roxas" width="400" height="600" loading="lazy" />
+          <h3>Labirinto</h3>
+          <p>2025</p>
+          <a href="#detalhe-23">Detalhes<span class="so-leitor"> de Labirinto</span></a>
+        </article>
+        <article>
+          <img src="img/capa24.jpg" alt="Capa de Pulso: uma linha de batimento cardíaco luminosa sobre círculos azuis" width="400" height="600" loading="lazy" />
+          <h3>Pulso</h3>
+          <p>2026</p>
+          <a href="#detalhe-24">Detalhes<span class="so-leitor"> de Pulso</span></a>
+        </article>
+      </section>
+
+      <section id="documentarios" aria-labelledby="titulo-documentarios">
+        <h2 id="titulo-documentarios">Documentários</h2>
+        <article>
+          <img src="img/capa25.jpg" alt="Capa de Ilhas do Atlântico: ilhas com montanhas no meio do mar, com névoa" width="400" height="600" loading="lazy" />
+          <h3>Ilhas do Atlântico</h3>
+          <p>2024</p>
+          <a href="#detalhe-25">Detalhes<span class="so-leitor"> de Ilhas do Atlântico</span></a>
+        </article>
+        <article>
+          <img src="img/capa26.jpg" alt="Capa de Cidades Vivas: uma cidade ao entardecer, com uma ponte e janelas acesas" width="400" height="600" loading="lazy" />
+          <h3>Cidades Vivas</h3>
+          <p>2022</p>
+          <a href="#detalhe-26">Detalhes<span class="so-leitor"> de Cidades Vivas</span></a>
+        </article>
+        <article>
+          <img src="img/capa27.jpg" alt="Capa de Floresta Viva: uma floresta de pinheiros envolta em nevoeiro" width="400" height="600" loading="lazy" />
+          <h3>Floresta Viva</h3>
+          <p>2023</p>
+          <a href="#detalhe-27">Detalhes<span class="so-leitor"> de Floresta Viva</span></a>
+        </article>
+        <article>
+          <img src="img/capa28.jpg" alt="Capa de Rios do Norte: um rio que serpenteia visto de cima" width="400" height="600" loading="lazy" />
+          <h3>Rios do Norte</h3>
+          <p>2024</p>
+          <a href="#detalhe-28">Detalhes<span class="so-leitor"> de Rios do Norte</span></a>
+        </article>
+        <article>
+          <img src="img/capa29.jpg" alt="Capa de Pedra e Mar: falésias junto ao mar ao pôr do sol" width="400" height="600" loading="lazy" />
+          <h3>Pedra e Mar</h3>
+          <p>2022</p>
+          <a href="#detalhe-29">Detalhes<span class="so-leitor"> de Pedra e Mar</span></a>
+        </article>
+        <article>
+          <img src="img/capa30.jpg" alt="Capa de Vulcão: um vulcão em erupção com lava a escorrer e fumo no céu" width="400" height="600" loading="lazy" />
+          <h3>Vulcão</h3>
+          <p>2023</p>
+          <a href="#detalhe-30">Detalhes<span class="so-leitor"> de Vulcão</span></a>
+        </article>
+      </section>
+
+      <section id="detalhe-1" aria-labelledby="titulo-1">
+        <img src="img/capa1.jpg" alt="Capa de Eclipse: um eclipse solar com uma coroa laranja sobre montanhas" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-1">Eclipse</h2>
+          <p><strong>Sinopse:</strong> Numa ilha isolada, um grupo de amigos descobre que o sol deixou de nascer.</p>
+          <p><strong>Ano:</strong> 2024</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#series">Voltar a Séries</a>
+        </div>
+      </section>
+
+      <section id="detalhe-2" aria-labelledby="titulo-2">
+        <img src="img/capa2.jpg" alt="Capa de Maré Alta: um pequeno barco num mar agitado, de noite, com a lua ao fundo" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-2">Maré Alta</h2>
+          <p><strong>Sinopse:</strong> Uma família de pescadores enfrenta o pior inverno em décadas.</p>
+          <p><strong>Ano:</strong> 2023</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#series">Voltar a Séries</a>
+        </div>
+      </section>
+
+      <section id="detalhe-3" aria-labelledby="titulo-3">
+        <img src="img/capa3.jpg" alt="Capa de Última Fronteira: uma estrada reta ao pôr do sol, a caminho das montanhas" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-3">Última Fronteira</h2>
+          <p><strong>Sinopse:</strong> Dois irmãos atravessam o país para chegarem a casa antes do Natal.</p>
+          <p><strong>Ano:</strong> 2025</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+            <span class="so-leitor">3 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#series">Voltar a Séries</a>
+        </div>
+      </section>
+
+      <section id="detalhe-4" aria-labelledby="titulo-4">
+        <img src="img/capa4.jpg" alt="Capa de Cinzas: brasas a subir no escuro, sobre uma colina" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-4">Cinzas</h2>
+          <p><strong>Sinopse:</strong> Depois do incêndio, uma aldeia tem de decidir se recomeça ou desiste.</p>
+          <p><strong>Ano:</strong> 2025</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#series">Voltar a Séries</a>
+        </div>
+      </section>
+
+      <section id="detalhe-5" aria-labelledby="titulo-5">
+        <img src="img/capa5.jpg" alt="Capa de Sinal: uma torre de rádio com ondas de sinal no céu" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-5">Sinal</h2>
+          <p><strong>Sinopse:</strong> Um técnico de rádio recebe uma mensagem que não devia existir.</p>
+          <p><strong>Ano:</strong> 2026</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#series">Voltar a Séries</a>
+        </div>
+      </section>
+
+      <section id="detalhe-6" aria-labelledby="titulo-6">
+        <img src="img/capa6.jpg" alt="Capa de Aurora: uma aurora boreal verde e roxa sobre montanhas" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-6">Aurora</h2>
+          <p><strong>Sinopse:</strong> Numa vila do Norte, as luzes do céu anunciam o regresso de alguém que ninguém esperava.</p>
+          <p><strong>Ano:</strong> 2026</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#series">Voltar a Séries</a>
+        </div>
+      </section>
+
+      <section id="detalhe-7" aria-labelledby="titulo-7">
+        <img src="img/capa7.jpg" alt="Capa de O Farol: um farol ao luar, com o feixe de luz sobre o mar" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-7">O Farol</h2>
+          <p><strong>Sinopse:</strong> Um guarda-faróis recebe uma visita inesperada numa noite de tempestade.</p>
+          <p><strong>Ano:</strong> 2022</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#filmes">Voltar a Filmes</a>
+        </div>
+      </section>
+
+      <section id="detalhe-8" aria-labelledby="titulo-8">
+        <img src="img/capa8.jpg" alt="Capa de Cidade de Vidro: arranha-céus com janelas acesas refletidos na água" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-8">Cidade de Vidro</h2>
+          <p><strong>Sinopse:</strong> Uma arquiteta descobre um segredo escondido no seu último projeto.</p>
+          <p><strong>Ano:</strong> 2024</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+            <span class="so-leitor">3 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#filmes">Voltar a Filmes</a>
+        </div>
+      </section>
+
+      <section id="detalhe-9" aria-labelledby="titulo-9">
+        <img src="img/capa9.jpg" alt="Capa de Noite Branca: uma linha de comboio coberta de neve, de noite, com uma luz ao fundo" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-9">Noite Branca</h2>
+          <p><strong>Sinopse:</strong> Uma viagem de comboio muda a vida de quatro desconhecidos.</p>
+          <p><strong>Ano:</strong> 2021</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#filmes">Voltar a Filmes</a>
+        </div>
+      </section>
+
+      <section id="detalhe-10" aria-labelledby="titulo-10">
+        <img src="img/capa10.jpg" alt="Capa de Deserto: dunas ao pôr do sol com um sol enorme" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-10">Deserto</h2>
+          <p><strong>Sinopse:</strong> Dois viajantes perdem-se no deserto e só têm água para três dias.</p>
+          <p><strong>Ano:</strong> 2023</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#filmes">Voltar a Filmes</a>
+        </div>
+      </section>
+
+      <section id="detalhe-11" aria-labelledby="titulo-11">
+        <img src="img/capa11.jpg" alt="Capa de Último Verão: um campo de trigo ao entardecer" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-11">Último Verão</h2>
+          <p><strong>Sinopse:</strong> Um grupo de amigos junta-se pela última vez antes de seguirem caminhos diferentes.</p>
+          <p><strong>Ano:</strong> 2021</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#filmes">Voltar a Filmes</a>
+        </div>
+      </section>
+
+      <section id="detalhe-12" aria-labelledby="titulo-12">
+        <img src="img/capa12.jpg" alt="Capa de A Ponte: uma ponte suspensa envolta em nevoeiro ao amanhecer" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-12">A Ponte</h2>
+          <p><strong>Sinopse:</strong> Dois irmãos encontram-se na ponte onde se despediram há vinte anos.</p>
+          <p><strong>Ano:</strong> 2024</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#filmes">Voltar a Filmes</a>
+        </div>
+      </section>
+
+      <section id="detalhe-13" aria-labelledby="titulo-13">
+        <img src="img/capa13.jpg" alt="Capa de Papel de Lua: um avião de papel a voar junto a uma lua crescente" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-13">Papel de Lua</h2>
+          <p><strong>Sinopse:</strong> Uma menina dobra um papel e encontra um mundo novo.</p>
+          <p><strong>Ano:</strong> 2025</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#curtas">Voltar a Curtas</a>
+        </div>
+      </section>
+
+      <section id="detalhe-14" aria-labelledby="titulo-14">
+        <img src="img/capa14.jpg" alt="Capa de Silêncio: uma onda sonora que se vai apagando numa linha reta" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-14">Silêncio</h2>
+          <p><strong>Sinopse:</strong> Um dia na vida de um músico que perdeu a audição.</p>
+          <p><strong>Ano:</strong> 2023</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#curtas">Voltar a Curtas</a>
+        </div>
+      </section>
+
+      <section id="detalhe-15" aria-labelledby="titulo-15">
+        <img src="img/capa15.jpg" alt="Capa de Chuva: luzes desfocadas de uma cidade e chuva numa janela" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-15">Chuva</h2>
+          <p><strong>Sinopse:</strong> Numa tarde de chuva, dois desconhecidos partilham o mesmo abrigo.</p>
+          <p><strong>Ano:</strong> 2024</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#curtas">Voltar a Curtas</a>
+        </div>
+      </section>
+
+      <section id="detalhe-16" aria-labelledby="titulo-16">
+        <img src="img/capa16.jpg" alt="Capa de Balão: um balão de ar quente no céu ao entardecer" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-16">Balão</h2>
+          <p><strong>Sinopse:</strong> Uma criança segue um balão por toda a cidade.</p>
+          <p><strong>Ano:</strong> 2025</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#curtas">Voltar a Curtas</a>
+        </div>
+      </section>
+
+      <section id="detalhe-17" aria-labelledby="titulo-17">
+        <img src="img/capa17.jpg" alt="Capa de Sombras: uma figura com uma longa sombra ao fim do dia" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-17">Sombras</h2>
+          <p><strong>Sinopse:</strong> Ao fim do dia, uma sombra conta a história de quem a projeta.</p>
+          <p><strong>Ano:</strong> 2023</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+            <span class="so-leitor">3 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#curtas">Voltar a Curtas</a>
+        </div>
+      </section>
+
+      <section id="detalhe-18" aria-labelledby="titulo-18">
+        <img src="img/capa18.jpg" alt="Capa de Janela: uma janela iluminada numa parede escura, com uma silhueta dentro" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-18">Janela</h2>
+          <p><strong>Sinopse:</strong> Uma mulher observa a rua da sua janela e inventa a vida de quem passa.</p>
+          <p><strong>Ano:</strong> 2025</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#curtas">Voltar a Curtas</a>
+        </div>
+      </section>
+
+      <section id="detalhe-19" aria-labelledby="titulo-19">
+        <img src="img/capa19.jpg" alt="Capa de Origem: pontos de luz em espiral a partir de um centro brilhante" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-19">Origem</h2>
+          <p><strong>Sinopse:</strong> A história de como tudo começou, contada por quem esteve lá.</p>
+          <p><strong>Ano:</strong> 2026</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#originais">Voltar a Originais</a>
+        </div>
+      </section>
+
+      <section id="detalhe-20" aria-labelledby="titulo-20">
+        <img src="img/capa20.jpg" alt="Capa de Horizonte Zero: o horizonte de uma cidade com o sol grande a pôr-se" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-20">Horizonte Zero</h2>
+          <p><strong>Sinopse:</strong> Uma equipa de cientistas tem 48 horas para salvar a cidade.</p>
+          <p><strong>Ano:</strong> 2026</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+            <span class="so-leitor">3 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#originais">Voltar a Originais</a>
+        </div>
+      </section>
+
+      <section id="detalhe-21" aria-labelledby="titulo-21">
+        <img src="img/capa21.jpg" alt="Capa de Código Vermelho: uma grelha vermelha em perspetiva com falhas de imagem" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-21">Código Vermelho</h2>
+          <p><strong>Sinopse:</strong> Uma hacker tem uma hora para travar um ataque que começou há dez anos.</p>
+          <p><strong>Ano:</strong> 2026</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#originais">Voltar a Originais</a>
+        </div>
+      </section>
+
+      <section id="detalhe-22" aria-labelledby="titulo-22">
+        <img src="img/capa22.jpg" alt="Capa de Nova: um planeta com anel no espaço, rodeado de estrelas" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-22">Nova</h2>
+          <p><strong>Sinopse:</strong> Uma nave recebe o sinal de um planeta que já devia estar morto.</p>
+          <p><strong>Ano:</strong> 2026</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#originais">Voltar a Originais</a>
+        </div>
+      </section>
+
+      <section id="detalhe-23" aria-labelledby="titulo-23">
+        <img src="img/capa23.jpg" alt="Capa de Labirinto: um labirinto de linhas luminosas roxas" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-23">Labirinto</h2>
+          <p><strong>Sinopse:</strong> Seis pessoas acordam num labirinto e só uma tem a chave.</p>
+          <p><strong>Ano:</strong> 2025</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+            <span class="so-leitor">3 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#originais">Voltar a Originais</a>
+        </div>
+      </section>
+
+      <section id="detalhe-24" aria-labelledby="titulo-24">
+        <img src="img/capa24.jpg" alt="Capa de Pulso: uma linha de batimento cardíaco luminosa sobre círculos azuis" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-24">Pulso</h2>
+          <p><strong>Sinopse:</strong> Num futuro próximo, um relógio mede o tempo que resta a cada pessoa.</p>
+          <p><strong>Ano:</strong> 2026</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#originais">Voltar a Originais</a>
+        </div>
+      </section>
+
+      <section id="detalhe-25" aria-labelledby="titulo-25">
+        <img src="img/capa25.jpg" alt="Capa de Ilhas do Atlântico: ilhas com montanhas no meio do mar, com névoa" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-25">Ilhas do Atlântico</h2>
+          <p><strong>Sinopse:</strong> Um olhar sobre a vida nas ilhas, das montanhas ao mar.</p>
+          <p><strong>Ano:</strong> 2024</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#documentarios">Voltar a Documentários</a>
+        </div>
+      </section>
+
+      <section id="detalhe-26" aria-labelledby="titulo-26">
+        <img src="img/capa26.jpg" alt="Capa de Cidades Vivas: uma cidade ao entardecer, com uma ponte e janelas acesas" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-26">Cidades Vivas</h2>
+          <p><strong>Sinopse:</strong> Como as pessoas transformam o espaço onde vivem.</p>
+          <p><strong>Ano:</strong> 2022</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#documentarios">Voltar a Documentários</a>
+        </div>
+      </section>
+
+      <section id="detalhe-27" aria-labelledby="titulo-27">
+        <img src="img/capa27.jpg" alt="Capa de Floresta Viva: uma floresta de pinheiros envolta em nevoeiro" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-27">Floresta Viva</h2>
+          <p><strong>Sinopse:</strong> O ciclo de vida de uma floresta ao longo de um ano.</p>
+          <p><strong>Ano:</strong> 2023</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#documentarios">Voltar a Documentários</a>
+        </div>
+      </section>
+
+      <section id="detalhe-28" aria-labelledby="titulo-28">
+        <img src="img/capa28.jpg" alt="Capa de Rios do Norte: um rio que serpenteia visto de cima" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-28">Rios do Norte</h2>
+          <p><strong>Sinopse:</strong> A viagem de um rio, da nascente ao mar.</p>
+          <p><strong>Ano:</strong> 2024</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#documentarios">Voltar a Documentários</a>
+        </div>
+      </section>
+
+      <section id="detalhe-29" aria-labelledby="titulo-29">
+        <img src="img/capa29.jpg" alt="Capa de Pedra e Mar: falésias junto ao mar ao pôr do sol" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-29">Pedra e Mar</h2>
+          <p><strong>Sinopse:</strong> A vida na costa onde a rocha encontra o oceano.</p>
+          <p><strong>Ano:</strong> 2022</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+            <span class="so-leitor">4 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#documentarios">Voltar a Documentários</a>
+        </div>
+      </section>
+
+      <section id="detalhe-30" aria-labelledby="titulo-30">
+        <img src="img/capa30.jpg" alt="Capa de Vulcão: um vulcão em erupção com lava a escorrer e fumo no céu" width="400" height="600" />
+        <div class="info">
+          <h2 id="titulo-30">Vulcão</h2>
+          <p><strong>Sinopse:</strong> A vida junto a um vulcão ativo e as pessoas que se recusam a partir.</p>
+          <p><strong>Ano:</strong> 2023</p>
+          <p>
+            <strong>Avaliação:</strong>
+            <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+            <span class="so-leitor">5 estrelas em 5</span>
+          </p>
+          <a class="botao" href="#documentarios">Voltar a Documentários</a>
+        </div>
+      </section>
+
+      <section id="configuracoes" aria-labelledby="titulo-config">
+        <h2 id="titulo-config">Configurações</h2>
+        <form>
+          <fieldset>
+            <legend>Preferências</legend>
+            <p><label><input type="checkbox" name="legendas" /> Legendas</label></p>
+            <p><label><input type="checkbox" name="velocidade" /> Controlo de velocidade</label></p>
+            <p><label><input type="checkbox" name="atalhos" /> Atalhos</label></p>
+            <p><label><input type="checkbox" name="voz" /> Comandos de voz</label></p>
+            <p><label><input type="checkbox" name="qualidade" /> 2K/4K</label></p>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Projeto de Design Hipermédia, UMa</p>
+    </footer>
+  </body>
+</html>

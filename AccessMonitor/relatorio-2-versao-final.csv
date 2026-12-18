@@ -1,0 +1,27 @@
+URI;Data;ID;Tipo de erro;Nivel de Conformidade;Critério;Descrição;Número de ocorrências;Valor;Pontuação
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;a_01a;Aviso;A;2.4.1;Constatei que o primeiro link da página nos permite saltar para o conteúdo principal.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;a_02b;Aviso;A;2.4.1;Encontrei 71 links para contornar blocos de conteúdo.;71;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;a_10;Sucesso;A;4.1.2;Verifiquei que todas as ligações têm nome acessível.;3;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;aria_03;Sucesso;A;1.3.1 4.1.2;Verifiquei que todos os estados e todas as propriedades ARIA têm um tipo de valor válido.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;aria_05;Sucesso;A;1.3.1 4.1.2;Verifiquei que todos os estados e todas as propriedades ARIA são permitidos.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;aria_07;Sucesso;A;1.3.1 4.1.2;Verifiquei que todos os atributos aria-* estão de acordo com a especificação ARIA.;69;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;button_01;Sucesso;A;4.1.2;Verifiquei que todos os elementos button têm nome acessível.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;color_02b;Sucesso;AA;1.4.3;Localizei 7 combinações de cores cujos rácios de contraste cumprem o rácio de contraste mínimo permitido pelas WCAG, que é de 3:1 para texto com tipos de letra maiores e de 4,5:1 para texto com tipos de letra normais.;7;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;element_02;Sucesso;A;4.1.2;Não encontrei nenhum elemento marcado com aria-hidden que tenha conteúdo focável;30;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;element_08;Sucesso;A;4.1.2;Constatei que todos os elementos com um papel semântico que confere aos seus descendentes um papel decorativo, não têm descendentes focáveis;68;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;heading_01;Sucesso;A;1.3.1;Constatei que todos os cabeçalhos desta página têm nome acessível;2;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;heading_03;Sucesso;A;1.3.1;Identifiquei exatamente um cabeçalho de nível 1.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;hx_01b;Aviso;AAA;1.3.1 2.4.10;Encontrei 2 cabeçalhos na página.;2;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;id_01;Sucesso;A;4.1.1;Constatei que nesta página não há</marks> atributos id repetidos.;78;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;img_01a;Sucesso;A;1.1.1;Constatei que todas as imagens da página têm o necessário equivalente alternativo em texto.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;landmark_01;Sucesso;AA;1.3.1 2.4.1;Constatei que o elemento com a semântica de banner não está contido dentro de nenhum elemento com outra semântica;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;landmark_05;Sucesso;AA;1.3.1;Constatei que o elemento com a semântica de contentinfo não está contido dentro de nenhum elemento com outra semântica;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;landmark_07;Sucesso;AA;1.3.1;Constatei que o elemento com a semântica de main não está contido dentro de nenhum elemento com outra semântica;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;landmark_09;Sucesso;AA;1.3.1 2.4.1;Encontrei um elemento com a semântica de banner.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;landmark_11;Sucesso;AA;1.3.1;Encontrei um elemento com a semântica de contentinfo.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;landmark_13;Sucesso;AA;1.3.1;Encontrei um elemento com a semântica de main.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;lang_01;Aviso;A;3.1.1;Verifiquei que o idioma principal da página está marcado como "pt-PT".;1;pt-PT;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;layout_01a;Sucesso;A;1.3.1;Constatei que não há elementos obsoletos usados para controlo visual da apresentação.;0;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;list_02;Sucesso;AA;1.3.1;Verifiquei que todas as listas só contêm itens de lista.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;textC_02;Aviso;AAA;1.4.6;Localizei 1 combinação de cor cuja relação de contraste é inferior ao rácio de contraste otimizado sugerido pelas WCAG, ou seja 4,5 para 1 para texto com letra grande e 7 para 1 para texto com letra normal.;1;;10,0
+https://berzsek.github.io/dh-projeto1/;2026-12-17 15:23:00;title_06;Sucesso;A;2.4.2;Encontrei um título na página e ele parece-me correto.;1;Rodflix;10,0

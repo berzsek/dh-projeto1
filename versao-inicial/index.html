@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rodflix: protótipo de uma plataforma de streaming em HTML e CSS." />
+    <title>Rodflix</title>
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <a class="salto" href="#principal">Saltar para o conteúdo</a>
+
+    <header>
+      <h1><a href="#inicio">Rodflix</a></h1>
+      <button type="button" popovertarget="menu">Menu</button>
+    </header>
+
+    <nav id="menu" popover aria-label="Categorias">
+      <button type="button" popovertarget="menu" popovertargetaction="hide">Fechar menu</button>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#series">Séries</a></li>
+        <li><a href="#filmes">Filmes</a></li>
+        <li><a href="#curtas">Curtas</a></li>
+        <li><a href="#originais">Originais</a></li>
+        <li><a href="#documentarios">Documentários</a></li>
+        <li><a href="#configuracoes">Configurações</a></li>
+      </ul>
+    </nav>
+
+    <main id="principal">
+      <section id="inicio" aria-labelledby="titulo-inicio">
+        <h2 id="titulo-inicio">Bem-vindo ao Rodflix</h2>
+        <img src="img/destaque.jpg" alt="Imagem de destaque do Rodflix" width="1280" height="720" />
+        <p>Séries, filmes, curtas, originais e documentários num só sítio.</p>
+        <a class="botao" href="#series">Ver catálogo</a>
+      </section>
+
+      <section id="series" aria-labelledby="titulo-series">
+        <h2 id="titulo-series">Séries</h2>
+        <article>
+          <img src="img/capa1.jpg" alt="Capa: Série 1" width="400" height="600" loading="lazy" />
+          <h3>Série 1</h3>
+          <p>2021</p>
+          <a href="#detalhe-1">Detalhes<span class="so-leitor"> de Série 1</span></a>
+        </article>
+        <article>
+          <img src="img/capa2.jpg" alt="Capa: Série 2" width="400" height="600" loading="lazy" />
+          <h3>Série 2</h3>
+          <p>2022</p>
+          <a href="#detalhe-2">Detalhes<span class="so-leitor"> de Série 2</span></a>
+        </article>
+        <article>
+          <img src="img/capa3.jpg" alt="Capa: Série 3" width="400" height="600" loading="lazy" />
+          <h3>Série 3</h3>
+          <p>2023</p>
+          <a href="#detalhe-3">Detalhes<span class="so-leitor"> de Série 3</span></a>
+        </article>
+      </section>
+
+      <section id="filmes" aria-labelledby="titulo-filmes">
+        <h2 id="titulo-filmes">Filmes</h2>
+        <article>
+          <img src="img/capa4.jpg" alt="Capa: Filme 1" width="400" height="600" loading="lazy" />
+          <h3>Filme 1</h3>
+          <p>2024</p>
+          <a href="#detalhe-4">Detalhes<span class="so-leitor"> de Filme 1</span></a>
+        </article>
+        <article>
+          <img src="img/capa5.jpg" alt="Capa: Filme 2" width="400" height="600" loading="lazy" />
+          <h3>Filme 2</h3>
+          <p>2025</p>
+          <a href="#detalhe-5">Detalhes<span class="so-leitor"> de Filme 2</span></a>
+        </article>
+        <article>
+          <img src="img/capa6.jpg" alt="Capa: Filme 3" width="400" height="600" loading="lazy" />
+          <h3>Filme 3</h3>
+          <p>2026</p>
+          <a href="#detalhe-6">Detalhes<span class="so-leitor"> de Filme 3</span></a>
+        </article>
+      </section>
+
+      <section id="curtas" aria-labelledby="titulo-curtas">
+        <h2 id="titulo-curtas">Curtas</h2>
+        <article>
+          <img src="img/capa7.jpg" alt="Capa: Curta 1" width="400" height="600" loading="lazy" />
+          <h3>Curta 1</h3>
+          <p>2020</p>
+          <a href="#detalhe-7">Detalhes<span class="so-leitor"> de Curta 1</span></a>
+        </article>
+        <article>
+          <img src="img/capa8.jpg" alt="Capa: Curta 2" width="400" height="600" loading="lazy" />
+          <h3>Curta 2</h3>
+          <p>2021</p>
+          <a href="#detalhe-8">Detalhes<span class="so-leitor"> de Curta 2</span></a>
+        </article>
+      </section>
+
+      <section id="originais" aria-labelledby="titulo-originais">
+        <h2 id="titulo-originais">Originais</h2>
+        <article>
+          <img src="img/capa9.jpg" alt="Capa: Original 1" width="400" height="600" loading="lazy" />
+          <h3>Original 1</h3>
+          <p>2022</p>
+          <a href="#detalhe-9">Detalhes<span class="so-leitor"> de Original 1</span></a>
+        </article>
+        <article>
+          <img src="img/capa10.jpg" alt="Capa: Original 2" width="400" height="600" loading="lazy" />
+          <h3>Original 2</h3>
+          <p>2023</p>
+          <a href="#detalhe-10">Detalhes<span class="so-leitor"> de Original 2</span></a>
+        </article>
+      </section>
+
+      <section id="documentarios" aria-labelledby="titulo-documentarios">
+        <h2 id="titulo-documentarios">Documentários</h2>
+        <article>
+          <img src="img/capa11.jpg" alt="Capa: Documentário 1" width="400" height="600" loading="lazy" />
+          <h3>Documentário 1</h3>
+          <p>2024</p>
+          <a href="#detalhe-11">Detalhes<span class="so-leitor"> de Documentário 1</span></a>
+        </article>
+        <article>
+          <img src="img/capa12.jpg" alt="Capa: Documentário 2" width="400" height="600" loading="lazy" />
+          <h3>Documentário 2</h3>
+          <p>2025</p>
+          <a href="#detalhe-12">Detalhes<span class="so-leitor"> de Documentário 2</span></a>
+        </article>
+      </section>
+
+      <section id="detalhe-1" aria-labelledby="titulo-1">
+        <h2 id="titulo-1">Série 1</h2>
+        <img src="img/capa1.jpg" alt="Capa: Série 1" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação da série 1.</p>
+        <p><strong>Ano:</strong> 2021</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+          <span class="so-leitor">4 estrelas em 5</span>
+        </p>
+        <a href="#series">Voltar a Séries</a>
+      </section>
+
+      <section id="detalhe-2" aria-labelledby="titulo-2">
+        <h2 id="titulo-2">Série 2</h2>
+        <img src="img/capa2.jpg" alt="Capa: Série 2" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação da série 2.</p>
+        <p><strong>Ano:</strong> 2022</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+          <span class="so-leitor">5 estrelas em 5</span>
+        </p>
+        <a href="#series">Voltar a Séries</a>
+      </section>
+
+      <section id="detalhe-3" aria-labelledby="titulo-3">
+        <h2 id="titulo-3">Série 3</h2>
+        <img src="img/capa3.jpg" alt="Capa: Série 3" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação da série 3.</p>
+        <p><strong>Ano:</strong> 2023</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+          <span class="so-leitor">3 estrelas em 5</span>
+        </p>
+        <a href="#series">Voltar a Séries</a>
+      </section>
+
+      <section id="detalhe-4" aria-labelledby="titulo-4">
+        <h2 id="titulo-4">Filme 1</h2>
+        <img src="img/capa4.jpg" alt="Capa: Filme 1" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do filme 1.</p>
+        <p><strong>Ano:</strong> 2024</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+          <span class="so-leitor">4 estrelas em 5</span>
+        </p>
+        <a href="#filmes">Voltar a Filmes</a>
+      </section>
+
+      <section id="detalhe-5" aria-labelledby="titulo-5">
+        <h2 id="titulo-5">Filme 2</h2>
+        <img src="img/capa5.jpg" alt="Capa: Filme 2" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do filme 2.</p>
+        <p><strong>Ano:</strong> 2025</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+          <span class="so-leitor">5 estrelas em 5</span>
+        </p>
+        <a href="#filmes">Voltar a Filmes</a>
+      </section>
+
+      <section id="detalhe-6" aria-labelledby="titulo-6">
+        <h2 id="titulo-6">Filme 3</h2>
+        <img src="img/capa6.jpg" alt="Capa: Filme 3" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do filme 3.</p>
+        <p><strong>Ano:</strong> 2026</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+          <span class="so-leitor">3 estrelas em 5</span>
+        </p>
+        <a href="#filmes">Voltar a Filmes</a>
+      </section>
+
+      <section id="detalhe-7" aria-labelledby="titulo-7">
+        <h2 id="titulo-7">Curta 1</h2>
+        <img src="img/capa7.jpg" alt="Capa: Curta 1" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do curta 1.</p>
+        <p><strong>Ano:</strong> 2020</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+          <span class="so-leitor">4 estrelas em 5</span>
+        </p>
+        <a href="#curtas">Voltar a Curtas</a>
+      </section>
+
+      <section id="detalhe-8" aria-labelledby="titulo-8">
+        <h2 id="titulo-8">Curta 2</h2>
+        <img src="img/capa8.jpg" alt="Capa: Curta 2" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do curta 2.</p>
+        <p><strong>Ano:</strong> 2021</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 2" aria-hidden="true"></span>
+          <span class="so-leitor">2 estrelas em 5</span>
+        </p>
+        <a href="#curtas">Voltar a Curtas</a>
+      </section>
+
+      <section id="detalhe-9" aria-labelledby="titulo-9">
+        <h2 id="titulo-9">Original 1</h2>
+        <img src="img/capa9.jpg" alt="Capa: Original 1" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do original 1.</p>
+        <p><strong>Ano:</strong> 2022</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 5" aria-hidden="true"></span>
+          <span class="so-leitor">5 estrelas em 5</span>
+        </p>
+        <a href="#originais">Voltar a Originais</a>
+      </section>
+
+      <section id="detalhe-10" aria-labelledby="titulo-10">
+        <h2 id="titulo-10">Original 2</h2>
+        <img src="img/capa10.jpg" alt="Capa: Original 2" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do original 2.</p>
+        <p><strong>Ano:</strong> 2023</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+          <span class="so-leitor">4 estrelas em 5</span>
+        </p>
+        <a href="#originais">Voltar a Originais</a>
+      </section>
+
+      <section id="detalhe-11" aria-labelledby="titulo-11">
+        <h2 id="titulo-11">Documentário 1</h2>
+        <img src="img/capa11.jpg" alt="Capa: Documentário 1" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do documentário 1.</p>
+        <p><strong>Ano:</strong> 2024</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 3" aria-hidden="true"></span>
+          <span class="so-leitor">3 estrelas em 5</span>
+        </p>
+        <a href="#documentarios">Voltar a Documentários</a>
+      </section>
+
+      <section id="detalhe-12" aria-labelledby="titulo-12">
+        <h2 id="titulo-12">Documentário 2</h2>
+        <img src="img/capa12.jpg" alt="Capa: Documentário 2" width="400" height="600" />
+        <p><strong>Sinopse:</strong> Texto de apresentação do documentário 2.</p>
+        <p><strong>Ano:</strong> 2025</p>
+        <p>
+          <strong>Avaliação:</strong>
+          <span class="estrelas" style="--nota: 4" aria-hidden="true"></span>
+          <span class="so-leitor">4 estrelas em 5</span>
+        </p>
+        <a href="#documentarios">Voltar a Documentários</a>
+      </section>
+
+      <section id="configuracoes" aria-labelledby="titulo-config">
+        <h2 id="titulo-config">Configurações</h2>
+        <form>
+          <fieldset>
+            <legend>Preferências</legend>
+            <p><label><input type="checkbox" name="legendas" /> Legendas</label></p>
+            <p><label><input type="checkbox" name="velocidade" /> Controlo de velocidade</label></p>
+            <p><label><input type="checkbox" name="atalhos" /> Atalhos</label></p>
+            <p><label><input type="checkbox" name="voz" /> Comandos de voz</label></p>
+            <p><label><input type="checkbox" name="qualidade" /> 2K/4K</label></p>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Projeto de Design Hipermédia, UMa</p>
+    </footer>
+  </body>
+</html>
